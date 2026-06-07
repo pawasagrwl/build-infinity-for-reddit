@@ -1,0 +1,24 @@
+# Credentials
+.env
+
+# Downloaded dependencies
+jdk17/
+android_sdk/
+
+# Cloned source repo
+Infinity-For-Reddit/
+
+# Build outputs
+*.apk
+*.jks
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter notebooks (local copies)
+*.ipynb
+
+# Misc
+log.txt
+temp_download.zip
